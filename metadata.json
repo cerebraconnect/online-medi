@@ -1,0 +1,5 @@
+{
+  "name": "MediStore Pro",
+  "description": "A comprehensive medical supply procurement and patient management application featuring a product catalog, prescription uploads, order tracking, and a pharmacist portal.",
+  "requestFramePermissions": []
+}
